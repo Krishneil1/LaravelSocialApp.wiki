@@ -7,21 +7,21 @@ This is a tutorial app for a project I am working on.
 
 After installing Laravel 5.1. I did some housekeeping. Remove unnecessary file. Followed by adding a HomeController which extend the base controller.
 
-`namespace Chatty\Http\Controllers;`
+``namespace Chatty\Http\Controllers;``
 
-`class HomeController extends Controller`
-`{`
-    `public function index()`
-    `{`
-        `return view ('home');`
-    `}`
-`}`
-Next I added a route 'index'.
+``class HomeController extends Controller``
+``{``
+    ``public function index()``
+    ``{``
+        ``return view ('home');``
+    ``}``
+``}``
+`Next I added a route 'index'.`
 
-`Route::get('/',[`
-    `'uses' => '\Chatty\Http\Controllers\HomeController@index',`
-    `'as' => 'home',`
-`]);`
+``Route::get('/',[``
+    ``'uses' => '\Chatty\Http\Controllers\HomeController@index',``
+    ``'as' => 'home',``
+``]);``
 In the views folder add a view as home.blade.php. Laravel uses blade templating. This can be as simple as writing home. However in this case it is as follows.
 
 `@extends('templates.default')`
