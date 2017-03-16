@@ -4,7 +4,8 @@ This is a tutorial app for project I am working on.
 
 ## Brief Notes
 
-### Adding HomeController and Base Template After installing Laravel 5.1. I did some housekeeping. Remove unnecessary file. Followed by adding a HomeController which extend the base controller.
+### Adding HomeController and Base Template After installing Laravel 5.1. I did some housekeeping. 
+Remove unnecessary file. Followed by adding a HomeController which extend the base controller.
 
 namespace Chatty\Http\Controllers;
 
@@ -277,7 +278,7 @@ class AuthController extends Controller
             ->with('info','Your account has been created and you can now sign in');
     }
 }
-#### Model
+### Model
 
 We are going to create a model inside app folder and delete the existing User.php model. Create a folder Models inside app
 
@@ -389,7 +390,7 @@ You also need to use Auth built in library for Laravel. ###Implementing the User
 
 In your user model create following methods
 
-###SignOut
+### SignOut
 
 In your auth controller implement a sign out method.
 
